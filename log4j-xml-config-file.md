@@ -1,4 +1,4 @@
-`<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
 <log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/"
     debug="false" >
@@ -30,4 +30,4 @@
         <appender-ref ref="fileAppender" />
     </root>
 
-</log4j:configuration>`
+</log4j:configuration>
