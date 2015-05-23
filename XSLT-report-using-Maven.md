@@ -1,0 +1,1 @@
+http://blog.varunin.com/2012/05/generate-testng-xslt-report-using-maven.html
