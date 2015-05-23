@@ -1,4 +1,7 @@
 // method to get a certain value from a certain .properties file
+
+***
+
 	public static String getValueFromPropertiesFile(String value,
 			String fileName) {
 		Properties prop = new Properties();
